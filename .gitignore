@@ -1,0 +1,44 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+*.env.local
+
+# Logs
+*.log
+greenlaw.log
+
+# Vector Store (regenerate with rag_ingest.py)
+# Uncomment below to exclude vector store from repo
+# backend/data/vector_store/*.index
+# backend/data/vector_store/*.pkl
+
+# Temporary files
+*.tmp
+*.temp
+
+# Distribution
+dist/
+build/
